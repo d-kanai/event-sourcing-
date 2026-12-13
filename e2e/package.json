@@ -6,7 +6,7 @@
     "test": "cucumber-js"
   },
   "dependencies": {
-    "@cucumber/cucumber": "^11.2.0",
+    "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.49.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.2"
